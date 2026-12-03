@@ -1,12 +1,12 @@
 PDC project - Sensor Data Analyzer (Sequential, Parallel, MPI)
-=========================================================
+==============================================================
 
 Files (in order)
-  1. phase1_seq.cpp          Sequential analyzer
-  2. phase2_threads.cpp      Multithreaded analyzer (std::thread)
-  3. phase3_mpi.cpp          Distributed analyzer (MPI)
-  4. analyze.py              Runs seq + threads for several sizes, prints a table
-  5. make_csv.py             Writes performance_results.csv
+  1. phase1_seq.cpp                Sequential analyzer
+  2. phase2_threads.cpp            Multithreaded analyzer (std::thread)
+  3. phase3_mpi.cpp                Distributed analyzer (MPI)
+  4. analyze.py                    Runs seq + threads for several sizes, prints a table
+  5. make_csv.py                   Writes performance_results.csv
   6. speedup_efficiency_graphs.py  Draws speedup/efficiency graphs (PNG)
 
 Requirements
@@ -32,6 +32,23 @@ Step 4: Benchmark, CSV, and graph
   python3 speedup_efficiency_graphs.py
 
   Output: performance_results.csv and speedup_efficiency_graphs.png
+
+ (labex) Commands
+  These paths only exist on the online compiler. On a personal laptop, skip this section.
+
+  Create the project folder and copy the source files into it:
+    mkdir -p /home/labex/project/pdc_threads
+    cp /home/labex/project/phase1_seq.cpp /home/labex/project/phase2_threads.cpp /home/labex/project/analyze.py /home/labex/project/pdc_threads/
+
+  Check the working directory and list the files:
+    pwd
+    ls -la
+
+  Check the generated graph file and its size:
+    ls -lh /home/labex/project/pdc_threads/speedup_efficiency_graphs.png /home/labex/project/speedup_efficiency_graphs.png
+
+  Open the graph in VS Code:
+    code /home/labex/project/pdc_threads/speedup_efficiency_graphs.png
 
 Notes
   - Timings vary between machines and runs. Run the benchmark a few times and
