@@ -1,4 +1,4 @@
-PDC Lab - Sensor Data Analyzer (Sequential, Threads, MPI)
+PDC project - Sensor Data Analyzer (Sequential, Threads, MPI)
 =========================================================
 
 Files (in order)
