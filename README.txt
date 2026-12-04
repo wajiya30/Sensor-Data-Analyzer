@@ -3,7 +3,7 @@ PDC project - Sensor Data Analyzer (Sequential, Parallel, MPI)
 
 Files (in order)
   1. phase1_seq.cpp                Sequential analyzer
-  2. phase2_threads.cpp            Multithreaded analyzer (std::thread)
+  2. phase2_threads.cpp            Parallel/Multithreaded analyzer (std::thread)
   3. phase3_mpi.cpp                Distributed analyzer (MPI)
   4. analyze.py                    Runs seq + threads for several sizes, prints a table
   5. make_csv.py                   Writes performance_results.csv
